@@ -1,0 +1,160 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    font-family: "Telefon", Sans-Serif;
+    color: white;
+}
+
+/* HEADER */
+
+.header {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+    font-weight: bold;
+}
+
+.left-side {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 10rem;
+    margin-right: 3rem;
+    margin-left: 1rem;
+}
+
+.nav-bar {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-around;
+}
+
+.header .left-side .nav-bar .nav-links div {
+    margin-right: 1rem;
+}
+
+
+.right-side {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-side div {
+    padding: 1rem;
+    margin: 0.6rem;
+    background-color: #36383f;
+    border-radius: 5px;
+}
+
+.right-side .glass-container {
+    background-color: black;
+    color: #585f62;
+    font-size: 2rem;
+    padding: 0;
+}
+
+/* CONTENT */
+.content {
+    background: #303035;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    position: relative; 
+}
+
+.main-content {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3em;
+    box-sizing: border-box;
+}
+
+.main-content div {
+    padding: 1.5rem;
+}
+
+.p1 {
+    font-size: 1.8rem;
+}
+
+.p2 {
+    font-size: 1.5rem;
+    color: #646464;
+}
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+button {
+    padding: 1rem 1.5rem;
+    font-size: 1.5rem;
+}
+
+.b1 {
+    background-color: #4bce79;
+    color: black;
+    border: none;
+    border-radius: 3px;
+}
+
+.b2 {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 3px;
+}
+
+.image {
+    width: 45%;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.this-is {
+    font-weight: bold;
+    padding: 0.5rem 2rem;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+}
+
+.footer .foot-link {
+    background-color: #36383f;
+    padding: 20px;
+    border: 1px solid white;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+}
+
+.footer .foot-link span {
+    font-weight: bold;
+    font-size: 1.2em;
+}
